@@ -1,0 +1,43 @@
+/* Layout global */
+#root {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+body {
+  background: #f5f7fb;
+}
+
+/* Styles pour Home.jsx migrés vers index.css ou gérés par Bootstrap/classes utilitaires */
+
+/* Pour voir la Sidebar qui est actuellement invisible */
+.sidebar-container {
+    background: rgba(26, 37, 47, 0.95) !important; /* Fond sombre pour contraste */
+    color: white !important;
+}
+
+.sidebar-container .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.sidebar-container .nav-link:hover, 
+.sidebar-container .nav-link.active {
+    background: #0d6efd !important;
+    color: white !important;
+}
+
+/* Pour voir le contenu principal */
+.main-content {
+    background-color: #f8f9fa !important; /* Gris très clair pour le fond */
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.section {
+    background: white !important;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    color: #333 !important; /* Texte sombre */
+}
